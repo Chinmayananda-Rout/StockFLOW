@@ -1,0 +1,27 @@
+# --- BACKEND ---
+backend/node_modules/
+backend/.env
+backend/*.log
+
+# --- FRONTEND ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+
+# --- SYSTEM & EDITORS ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- MISC ---
+logs/
+*.log
